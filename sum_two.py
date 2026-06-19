@@ -1,6 +1,6 @@
 
 def isSumTwo(numbers: list[int], sum: int):
-    set_numbers = set(numbers)
+    set_numbers = set()
     for number in numbers:
         needed_number = sum - number
         if needed_number in set_numbers:
